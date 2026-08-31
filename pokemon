@@ -1,0 +1,7 @@
+import random
+
+Class Pokemon:
+
+#Constutor da classe
+
+ Def_init_ (self,nome,vida
